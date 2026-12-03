@@ -1,0 +1,6 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+body{@apply bg-paper text-ink font-sans}
+pre{@apply bg-ink text-paper text-xs p-3 rounded overflow-x-auto}
+.term{border-bottom:1px dotted #a8812c;cursor:help;position:relative}
+.term:hover::after,.term:focus::after{content:attr(data-d);position:absolute;left:0;top:1.4em;width:16rem;background:#1d2b36;color:#eef1f3;padding:.5rem;font-size:.75rem;z-index:20;border-radius:4px}
+:focus-visible{outline:2px solid #a8812c}

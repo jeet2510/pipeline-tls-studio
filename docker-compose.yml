@@ -1,0 +1,10 @@
+services:
+  tls-lab:
+    build: .
+    ports: ["8080:8080"]
+    healthcheck:
+      test: ["CMD","python","-c","import urllib.request as u;u.urlopen('http://localhost:8080/api/health')"]
+      interval: 15s
+      timeout: 3s
+      retries: 3
+    restart: unless-stopped
